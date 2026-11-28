@@ -1,5 +1,5 @@
 # 🛠 🚀 Spring Certification 🚀 🛠 
-Exercises for Spring Certified Professional
+Exercises for Spring Certified Professional 2024 [v2]
 
 ## ✅ Spring Bean Container Lifecycle ✅
 Spring Bean container runs through 3 distinct phases:

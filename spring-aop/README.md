@@ -1,5 +1,5 @@
 # 🛠 🚀 Spring Certification 🚀 🛠 
-Exercises for Spring Certified Professional
+Exercises for Spring Certified Professional 2024 [v2]
 
 ## ✅ Spring AOP ✅
 Here is an example of applying AOP.
